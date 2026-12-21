@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WORLD ORDER — Geopolitical Strategy Simulator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Country selection -->
+<section id="select" class="screen">
+  <header class="sel-head">
+    <div>
+      <h1>World Order</h1>
+      <p>Choose the nation you will lead. Twenty-three other governments will pursue their own interests, whatever you do.</p>
+    </div>
+    <div class="sel-tools">
+      <div class="modes"><button class="btn on" data-act="mode" data-m="single">Single player</button><button class="btn ghost" data-act="mode" data-m="multi">Multiplayer</button><button class="btn ghost" data-act="joinui">Join online game</button></div>
+      <label>World seed <input id="seed" type="text" inputmode="numeric" placeholder="random"></label>
+      <button class="btn" id="btn-continue" data-act="continue" hidden>Continue saved game</button>
+    </div>
+  </header>
+  <div class="sel-body">
+    <div id="cards" class="cards"></div>
+    <aside id="sel-detail" class="sel-detail"></aside>
+  </div>
+</section>
+
+<!-- Main game -->
+<section id="game" class="screen" hidden>
+  <header id="topbar"></header>
+  <div class="layout">
+    <nav id="nav"></nav>
+    <main id="view"></main>
+    <aside id="side"></aside>
+  </div>
+</section>
+
+<div id="curtain" class="curtain" hidden></div>
+<div id="modal" class="modal" hidden></div>
+<div id="toast" class="toast" hidden></div>
+
+<script src="countries.js"></script>
+<script src="game.js"></script>
+<script src="ui.js"></script>
+<script src="multi.js"></script>
+</body>
+</html>
